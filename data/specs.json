@@ -1,0 +1,16 @@
+{
+  "xiaomi-13t-12gb-256gb-5g": {
+    "source": "https://www.mi.com/ae-en/product/xiaomi-13t-leica/specs/",
+    "pwm": 2880, "sensor": "1/1.28", "ois": true, "telephoto": true, "zoom": 2.08,
+    "sensorName": "Sony IMX707", "cameraMp": 50, "aperture": 1.9, "ufs": "UFS 3.1",
+    "charge": 67, "ip": "IP68", "weight": 197, "refresh": 144, "process": 4, "nfc": true
+  },
+  "poco-x6-pro": {
+    "source": "https://www.mi.com/global/product/poco-x6-pro/",
+    "pwm": 1920, "ufs": "UFS 4.0", "telephoto": false, "sensor": "1/2"
+  },
+  "poco-x7-pro": {
+    "source": "https://www.mi.com/global/product/poco-x7-pro/specs/",
+    "pwm": 1920, "ufs": "UFS 4.0", "telephoto": false, "sensor": "1/1.95"
+  }
+}

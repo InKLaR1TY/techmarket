@@ -1,0 +1,311 @@
+{
+  "iphone-16-pro": {
+    "name": "iPhone 16 Pro",
+    "price": 120000
+  },
+  "iphone-16": {
+    "name": "iPhone 16",
+    "price": 95000
+  },
+  "iphone-15-pro": {
+    "name": "iPhone 15 Pro",
+    "price": 105000
+  },
+  "iphone-15": {
+    "name": "iPhone 15",
+    "price": 80000
+  },
+  "iphone-14": {
+    "name": "iPhone 14",
+    "price": 67000
+  },
+  "iphone-13": {
+    "name": "iPhone 13",
+    "price": 55000
+  },
+  "galaxy-s25-ultra": {
+    "name": "Samsung Galaxy S25 Ultra",
+    "price": 130000
+  },
+  "galaxy-s24-ultra": {
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 110000
+  },
+  "galaxy-s24": {
+    "name": "Samsung Galaxy S24",
+    "price": 75000
+  },
+  "galaxy-s23": {
+    "name": "Samsung Galaxy S23",
+    "price": 52000
+  },
+  "galaxy-a55": {
+    "name": "Samsung Galaxy A55",
+    "price": 33000
+  },
+  "galaxy-a35": {
+    "name": "Samsung Galaxy A35",
+    "price": 28000
+  },
+  "xiaomi-15": {
+    "name": "Xiaomi 15",
+    "price": 90000
+  },
+  "xiaomi-14": {
+    "name": "Xiaomi 14",
+    "price": 70000
+  },
+  "xiaomi-13t-12gb-256gb-5g": {
+    "name": "Xiaomi 13T",
+    "price": 35000
+  },
+  "xiaomi-13": {
+    "name": "Xiaomi 13",
+    "price": 60000
+  },
+  "xiaomi-redmi-note-14-pro-plus-12gb-256gb-5g": {
+    "name": "Redmi Note 14 Pro+",
+    "price": 45000
+  },
+  "redmi-note-13-pro-plus": {
+    "name": "Redmi Note 13 Pro+",
+    "price": 36000
+  },
+  "xiaomi-redmi-note-13-allphones-8425-12gb-128gb-5g": {
+    "name": "Redmi Note 13",
+    "price": 25000
+  },
+  "redmi-13c": {
+    "name": "Redmi 13C",
+    "price": 15000
+  },
+  "poco-f6-pro": {
+    "name": "Poco F6 Pro",
+    "price": 55000
+  },
+  "poco-f6": {
+    "name": "Poco F6",
+    "price": 42000
+  },
+  "poco-x6-pro": {
+    "name": "Poco X6 Pro",
+    "price": 27500
+  },
+  "poco-x6": {
+    "name": "Poco X6",
+    "price": 25000
+  },
+  "xiaomi-poco-m6-pro-4g-8gb-256gb-4g-lte": {
+    "name": "Poco M6 Pro",
+    "price": 22000
+  },
+  "oneplus-13": {
+    "name": "OnePlus 13",
+    "price": 100000
+  },
+  "oneplus-12": {
+    "name": "OnePlus 12",
+    "price": 85000
+  },
+  "oneplus-12r": {
+    "name": "OnePlus 12R",
+    "price": 55000
+  },
+  "oneplus-nord-4-8gb-128gb-5g": {
+    "name": "OnePlus Nord 4",
+    "price": 40000
+  },
+  "pixel-9-pro": {
+    "name": "Google Pixel 9 Pro",
+    "price": 100000
+  },
+  "pixel-9": {
+    "name": "Google Pixel 9",
+    "price": 80000
+  },
+  "pixel-8-pro": {
+    "name": "Google Pixel 8 Pro",
+    "price": 90000
+  },
+  "pixel-8a": {
+    "name": "Google Pixel 8a",
+    "price": 45000
+  },
+  "pixel-7a": {
+    "name": "Google Pixel 7a",
+    "price": 38500
+  },
+  "realme-gt-6": {
+    "name": "Realme GT 6",
+    "price": 60000
+  },
+  "realme-gt-neo-6-12gb-256gb-5g": {
+    "name": "Realme GT Neo 6",
+    "price": 45000
+  },
+  "realme-12-pro-plus": {
+    "name": "Realme 12 Pro+",
+    "price": 40000
+  },
+  "realme-c67-8gb-128gb-4g": {
+    "name": "Realme C67",
+    "price": 18000
+  },
+  "magic6-pro": {
+    "name": "Honor Magic6 Pro",
+    "price": 110000
+  },
+  "honor-200-pro": {
+    "name": "Honor 200 Pro",
+    "price": 60000
+  },
+  "honor-200-12gb-512gb-5g": {
+    "name": "Honor 200",
+    "price": 40000
+  },
+  "honor-x8b-8gb-128gb-4g-lte": {
+    "name": "Honor X8b",
+    "price": 22000
+  },
+  "rog-phone-8": {
+    "name": "Asus ROG Phone 8",
+    "price": 90000
+  },
+  "asus-zenfone-10": {
+    "name": "Asus Zenfone 10",
+    "price": 65000
+  },
+  "xperia-1-vi": {
+    "name": "Sony Xperia 1 VI",
+    "price": 120000
+  },
+  "xperia-10-vi": {
+    "name": "Sony Xperia 10 VI",
+    "price": 45000
+  },
+  "edge-50-pro": {
+    "name": "Motorola Edge 50 Pro",
+    "price": 60000
+  },
+  "edge-50-fusion": {
+    "name": "Motorola Edge 50 Fusion",
+    "price": 35000
+  },
+  "nothing-phone-2": {
+    "name": "Nothing Phone 2",
+    "price": 55000
+  },
+  "nothing-phone-2a": {
+    "name": "Nothing Phone 2a",
+    "price": 37000
+  },
+  "nokia-g42-allphones-5181-8gb-128gb-5g": {
+    "name": "Nokia G42",
+    "price": 18000
+  },
+  "reno12-pro": {
+    "name": "Oppo Reno12 Pro",
+    "price": 60000
+  },
+  "oppo-reno12-allphones-6172-12gb-256gb-5g": {
+    "name": "Oppo Reno12",
+    "price": 45000
+  },
+  "vivo-v40-12gb-256gb-5g": {
+    "name": "Vivo V40",
+    "price": 50000
+  },
+  "vivo-x100-pro": {
+    "name": "Vivo X100 Pro",
+    "price": 120000
+  },
+  "nubia-z60-ultra-8gb-256gb-5g": {
+    "name": "ZTE Nubia Z60 Ultra",
+    "price": 70000
+  },
+  "nubia-redmagic-9-pro": {
+    "name": "ZTE RedMagic 9 Pro",
+    "price": 90000
+  },
+  "huawei-pura-70-pro-12gb-256gb-5g": {
+    "name": "Huawei Pura 70 Pro",
+    "price": 85000
+  },
+  "huawei-nova-12-aitoolbuzz-3676-8gb-256gb-5g": {
+    "name": "Huawei Nova 12",
+    "price": 35000
+  },
+  "meizu-21-12gb-256gb-5g": {
+    "name": "Meizu 21",
+    "price": 60000
+  },
+  "tecno-camon-30-pro-aitoolbuzz-11282-12gb-256gb-5g": {
+    "name": "Tecno Camon 30 Pro",
+    "price": 35000
+  },
+  "infinix-gt-20-pro-8gb-256gb-5g": {
+    "name": "Infinix GT 20 Pro",
+    "price": 30000
+  },
+  "infinix-note-40-pro-aitoolbuzz-4111-8gb-256gb-5g": {
+    "name": "Infinix Note 40 Pro",
+    "price": 30000
+  },
+  "xiaomi-poco-c65-4gb-128gb-4g-lte": {
+    "name": "Poco C65",
+    "price": 13000
+  },
+  "xiaomi-redmi-a3-4gb-64gb-4g": {
+    "name": "Redmi A3",
+    "price": 10000
+  },
+  "samsung-galaxy-m55-12gb-256gb-5g": {
+    "name": "Samsung Galaxy M55",
+    "price": 35000
+  },
+  "samsung-galaxy-m35-6gb-128gb-5g": {
+    "name": "Samsung Galaxy M35",
+    "price": 30000
+  },
+  "redmi-turbo-3": {
+    "name": "Xiaomi Redmi Turbo 3",
+    "price": 40000
+  },
+  "legion-phone-duel": {
+    "name": "Lenovo Legion Phone Duel",
+    "price": 70000
+  },
+  "fairphone-5-aitoolbuzz-2558-8gb-128gb-5g": {
+    "name": "Fairphone 5",
+    "price": 60000
+  },
+  "black-shark-5-pro": {
+    "name": "Black Shark 5 Pro",
+    "price": 60000
+  },
+  "iqoo-12": {
+    "name": "iQOO 12",
+    "price": 70000
+  },
+  "galaxy-s26": {},
+  "galaxy-s26-ultra": {},
+  "galaxy-a56": {},
+  "galaxy-a57": {},
+  "iphone-17": {},
+  "iphone-17-pro": {},
+  "iphone-17e": {},
+  "pixel-10": {},
+  "pixel-10-pro": {},
+  "pixel-9a": {},
+  "oneplus-15": {},
+  "poco-x7-pro": {},
+  "nothing-phone-3a": {},
+  "galaxy-s25": {},
+  "iphone-16-pro-max": {},
+  "iphone-13-mini": {},
+  "pixel-8": {},
+  "oneplus-13r": {},
+  "galaxy-a16": {},
+  "galaxy-a36": {},
+  "xiaomi-17": {}
+}

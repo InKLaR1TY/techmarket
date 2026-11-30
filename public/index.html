@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechMarket — Экспертно-поисковый портал смартфонов</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./custom.css">
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-blue-600 selection:text-white pb-24">
+
+  <header class="sticky top-0 z-50 glass-nav border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-white text-sm shadow-sm">
+          TM
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="font-bold text-base tracking-tight text-white">TechMarket</span>
+          <span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/20">Подбор по параметрам</span>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 p-1 rounded-xl border border-slate-800 flex items-center gap-1">
+        <button id="modeAiBtn" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-blue-600 text-white shadow">
+          ✨ Умный подбор
+        </button>
+        <button id="modeExpertBtn" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition text-slate-400 hover:text-white">
+          ⚙️ Режим «Эксперт» (Каталог)
+        </button>
+      </div>
+
+      <button type="button" data-toggle-modal class="hidden md:flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3.5 py-1.5 rounded-lg transition border border-slate-700">
+        <svg class="w-3.5 h-3.5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        <span>Паспорт проекта</span>
+      </button>
+
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+
+    <section id="aiModeContainer" class="space-y-6">
+
+      <div class="card-base border border-slate-800 p-5 sm:p-6 rounded-2xl relative shadow-lg">
+        <div class="flex items-center justify-between mb-2">
+          <label for="searchInput" class="text-xs font-semibold text-slate-300 uppercase tracking-wider">
+            Поисковый запрос на естественном языке
+          </label>
+          <span class="text-[11px] text-slate-400">Интерпретация смыслов в технические фильтры</span>
+        </div>
+
+        <form id="searchForm" class="relative flex items-center">
+          <input type="text" id="searchInput" maxlength="300"
+                 value="Хочу телефон до 35 000 руб. с отличной камерой для ночных фото и батареей на 1.5 дня"
+                 class="w-full bg-slate-950 border border-slate-700/80 focus:border-blue-500 rounded-xl px-4 py-3 text-sm text-slate-100 focus:outline-none transition pr-28 sm:pr-32">
+          <button type="submit" class="absolute right-1.5 bg-blue-600 hover:bg-blue-500 text-white font-medium px-4 py-2 rounded-lg text-xs transition shadow flex items-center gap-1.5">
+            <span id="searchBtnText">Анализ</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </button>
+        </form>
+
+        <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap items-center gap-2">
+          <span class="text-[11px] font-medium text-slate-400 mr-1">Извлеченные параметры:</span>
+          <span id="tagPrice" class="text-[11px] bg-slate-900 text-slate-300 border border-slate-700 px-2.5 py-1 rounded-md"></span>
+          <span id="tagCamera" class="text-[11px] bg-blue-950/60 text-blue-300 border border-blue-800/50 px-2.5 py-1 rounded-md"></span>
+          <span id="tagBattery" class="text-[11px] bg-slate-900 text-slate-300 border border-slate-700 px-2.5 py-1 rounded-md"></span>
+        </div>
+
+        <div class="mt-3 flex flex-wrap items-center gap-2">
+          <span class="text-[11px] font-medium text-slate-500 mr-1">Тестовые сценарии:</span>
+          <button type="button" data-preset="night" class="text-[11px] bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 px-2.5 py-1 rounded-lg transition">📸 Ночные снимки</button>
+          <button type="button" data-preset="gaming" class="text-[11px] bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 px-2.5 py-1 rounded-lg transition">🎮 Игры и плавный экран</button>
+          <button type="button" data-preset="battery" class="text-[11px] bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 px-2.5 py-1 rounded-lg transition">🔋 Автономность 2 дня</button>
+          <button type="button" data-preset="compact" class="text-[11px] bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 px-2.5 py-1 rounded-lg transition">📱 Компактный корпус</button>
+        </div>
+      </div>
+
+      <div id="aiBanner" class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl flex items-start gap-3 transition">
+        <div class="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 font-semibold text-xs">
+          TM
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h4 class="font-semibold text-slate-200 text-xs">Обоснование подбора</h4>
+            <span id="catalogSize" class="text-[10px] text-slate-400 font-mono"></span>
+          </div>
+          <p id="aiReasoningText" role="status" class="text-xs text-slate-300 mt-1 leading-relaxed">Загружаем каталог…</p>
+        </div>
+      </div>
+
+      <div id="recommendations" class="grid md:grid-cols-3 gap-5" aria-live="polite"></div>
+      <div id="onlineSection" class="hidden space-y-3">
+        <h3 class="font-bold text-sm text-white">Дополнительные модели из интернета</h3>
+        <div id="onlineRecommendations" class="grid md:grid-cols-3 gap-5"></div>
+      </div>
+
+      <div id="aiSpecsTable" class="hidden space-y-3 pt-4 border-t border-slate-800/80">
+        <div class="card-base border border-slate-800 p-4 rounded-xl flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+          <div>
+            <h3 class="font-bold text-sm text-white">Сравнительный разбор смартфонов</h3>
+            <p class="text-xs text-slate-400">Наведите на значок ⓘ возле параметра для получения экспертной подсказки</p>
+          </div>
+          <span class="text-xs bg-blue-950/60 text-blue-300 border border-blue-800/50 px-3 py-1 rounded-lg">
+            Сравнение Top-3
+          </span>
+        </div>
+
+        <div class="card-base border border-slate-800 rounded-xl overflow-hidden shadow-lg">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr id="comparisonHead" class="border-b border-slate-800 bg-slate-900/90 text-slate-400 font-semibold text-[11px] uppercase tracking-wider"></tr>
+              </thead>
+              <tbody id="comparisonBody" class="divide-y divide-slate-800/60"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="expertModeContainer" class="hidden space-y-6">
+
+      <div class="card-base border border-slate-800 p-4 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="font-bold text-base text-white">Параметрический каталог (Режим «Эксперт»)</h2>
+          <p id="expertStatus" class="text-xs text-slate-400" role="status">Загружаем каталог…</p>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 w-full sm:w-auto">
+          <input type="search" id="expertQuery" maxlength="100" aria-label="Поиск по модели или характеристике" placeholder="Поиск по модели, процессору, сенсору..." class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-slate-200 focus:outline-none w-full sm:w-64">
+          <select id="expertSort" aria-label="Сортировка" class="bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-300">
+            <option value="date">По новизне</option>
+            <option value="price">По цене (сначала дешевле)</option>
+            <option value="specs">По полноте характеристик</option>
+            <option value="battery">По ёмкости аккумулятора</option>
+            <option value="refresh">По частоте экрана</option>
+            <option value="brightness">По яркости экрана</option>
+            <option value="ram">По объёму ОЗУ</option>
+            <option value="weight">По весу (сначала легче)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-4 gap-6">
+
+        <form id="expertFilters" class="card-base border border-slate-800 p-4 rounded-xl space-y-5 h-fit">
+          <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
+            <h3 id="expertFilterTitle" class="font-bold text-xs uppercase tracking-wider text-slate-300">Фильтры</h3>
+            <button id="resetExpert" type="button" class="text-xs text-blue-400 hover:text-white">Сбросить</button>
+          </div>
+
+          <div>
+            <label class="text-xs font-medium text-slate-400 block mb-1">Бюджет (₽)</label>
+            <div class="flex gap-2">
+              <input type="number" id="priceMin" name="min" min="0" step="1" placeholder="От" aria-label="Минимальная цена" class="w-1/2 bg-slate-950 border border-slate-800 rounded p-1.5 text-xs text-slate-200">
+              <input type="number" id="priceMax" name="max" min="0" step="1" placeholder="До" aria-label="Максимальная цена" class="w-1/2 bg-slate-950 border border-slate-800 rounded p-1.5 text-xs text-slate-200">
+            </div>
+          </div>
+
+          <div id="expertFilterGroups" class="space-y-2"></div>
+          <p class="text-[10px] text-slate-400">Фильтр учитывает модели, у которых выбранное значение указано в источнике.</p>
+        </form>
+
+        <div class="lg:col-span-3 space-y-4">
+          <div id="expertResults" class="space-y-4"></div>
+          <button id="moreResults" type="button" class="hidden w-full bg-slate-800 hover:bg-slate-700 text-white font-medium py-2 rounded-lg text-xs border border-slate-700">Показать ещё</button>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <div id="defenseModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
+    <div class="card-base border border-slate-700 w-full max-w-2xl rounded-2xl p-6 space-y-5 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button type="button" data-toggle-modal class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg">✕</button>
+
+      <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+        <div class="w-8 h-8 rounded-lg bg-blue-600/20 border border-blue-500/30 text-blue-400 flex items-center justify-center font-bold text-sm">
+          📊
+        </div>
+        <div>
+          <h3 class="font-bold text-base text-white">Паспорт и продуктовая концепция TechMarket</h3>
+          <p class="text-xs text-slate-400">Материалы для защиты перед комиссией</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 text-xs">
+        <div class="bg-slate-900 p-3.5 rounded-xl border border-slate-800">
+          <div class="text-slate-400 font-medium">Сегментация пользователей:</div>
+          <div class="font-semibold text-slate-200 mt-1">1. «Делегаты» (поиск по описанию)</div>
+          <div class="font-semibold text-slate-200">2. «Исследователи» (Параметры)</div>
+        </div>
+        <div class="bg-slate-900 p-3.5 rounded-xl border border-slate-800">
+          <div class="text-slate-400 font-medium">Алгоритм подбора:</div>
+          <div class="font-bold text-emerald-400 mt-1">Разбор запроса и ранжирование</div>
+          <div class="text-[10px] text-slate-400">Каталог технических характеристик TechAPI</div>
+        </div>
+      </div>
+
+      <div class="space-y-2 text-xs">
+        <div class="font-semibold text-slate-300">Возможности проекта:</div>
+        <ul class="space-y-1.5 text-slate-400 list-disc list-inside">
+          <li>Подбор по описанию показывает до трёх моделей. В экспертном режиме доступны технические фильтры.</li>
+          <li>Подсказки ⓘ поясняют технические термины.</li>
+        </ul>
+      </div>
+
+      <button type="button" data-toggle-modal class="w-full bg-blue-600 hover:bg-blue-500 text-white font-medium py-2.5 rounded-xl text-xs transition">
+        Вернуться к прототипу
+      </button>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
